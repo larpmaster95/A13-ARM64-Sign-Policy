@@ -1,0 +1,65 @@
+{
+  "images": {
+    "system": {
+      "file": "C:\\Users\\user\\Downloads\\A13-OneUI61-ARM64-Reference-Builder-v2\\build\\system.reference.img",
+      "bytes": 5500829696,
+      "sha256": "41fa0f23d03780497fa049fa4de7b89a4330e7ed00aeb2a22459a60e25315465",
+      "expected_bytes": 5500829696,
+      "expected_sha256": "41fa0f23d03780497fa049fa4de7b89a4330e7ed00aeb2a22459a60e25315465",
+      "matches_build": true,
+      "raw_ext4": true,
+      "sparse": false,
+      "avb_footer_present": false,
+      "avb_header_at_start": false,
+      "avb_status": "No embedded AVB footer detected; not verified"
+    },
+    "product": {
+      "file": "C:\\Users\\user\\Downloads\\A13-OneUI61-ARM64-Reference-Builder-v2\\build\\product.reference.img",
+      "bytes": 1967128576,
+      "sha256": "b28a3aad1b4316360f1253d8854059ded7999632d22836b706bd2336e4191ba0",
+      "expected_bytes": 1967128576,
+      "expected_sha256": "b28a3aad1b4316360f1253d8854059ded7999632d22836b706bd2336e4191ba0",
+      "matches_build": true,
+      "raw_ext4": true,
+      "sparse": false,
+      "avb_footer_present": false,
+      "avb_header_at_start": false,
+      "avb_status": "No embedded AVB footer detected; not verified"
+    },
+    "system_ext": {
+      "file": "C:\\Users\\user\\Downloads\\A13-OneUI61-ARM64-Reference-Builder-v2\\build\\system_ext.reference.img",
+      "bytes": 567279616,
+      "sha256": "bbd4675785f090f6ded7027431d4aa3bb7938d31deb2c147c55bdfc74bd57072",
+      "expected_bytes": 567279616,
+      "expected_sha256": "bbd4675785f090f6ded7027431d4aa3bb7938d31deb2c147c55bdfc74bd57072",
+      "matches_build": true,
+      "raw_ext4": true,
+      "sparse": false,
+      "avb_footer_present": false,
+      "avb_header_at_start": false,
+      "avb_status": "No embedded AVB footer detected; not verified"
+    },
+    "vendor": {
+      "file": "C:\\Users\\user\\Downloads\\A13-OneUI61-ARM64-Integration-Builder-v1\\integration1\\vendor.arm64.integration.reference.img",
+      "bytes": 725614592,
+      "sha256": "ac90358359af7bda504780582d5f46cd2b02d3da011772cf9c7fb626716a4b8d",
+      "expected_bytes": 725614592,
+      "expected_sha256": "ac90358359af7bda504780582d5f46cd2b02d3da011772cf9c7fb626716a4b8d",
+      "matches_build": true,
+      "raw_ext4": true,
+      "sparse": false,
+      "avb_footer_present": false,
+      "avb_header_at_start": false,
+      "avb_status": "No embedded AVB footer detected; not verified"
+    }
+  },
+  "all_build_hashes_match": true,
+  "device_trust_verified": false,
+  "installation_ready": false,
+  "notes": [
+    "No images modified.",
+    "A matching SHA-256 verifies equality to the build report, not authenticity or AVB trust.",
+    "An absent footer does not rule out external vbmeta, which is not provided for these rebuilt images.",
+    "No bootloader/DSU trust changes performed."
+  ]
+}

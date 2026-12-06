@@ -1,0 +1,44 @@
+{
+  "policy_files_verified": 33,
+  "identical_files": 29,
+  "stock_reported_rules": 130,
+  "hybrid_reported_rules": 134,
+  "exact_text_common": 121,
+  "stock_only_observed": [
+    "(neverallow base_typeattr_473_31_0 iorapd_data_file_31_0 (dir (write lock relabelfrom append map unlink link rename execute quotaon mounton audit_access execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))",
+    "(neverallow base_typeattr_475_31_0 iorapd_data_file_31_0 (fifo_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_475_31_0 iorapd_data_file_31_0 (file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+    "(neverallow base_typeattr_475_31_0 iorapd_data_file_31_0 (lnk_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_475_31_0 iorapd_data_file_31_0 (sock_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_477_31_0 iorapd_service_31_0 (service_manager (find)))",
+    "(neverallow domain system_and_vendor_property_type (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+    "(neverallow domain system_and_vendor_property_type (property_service (set)))",
+    "(neverallow vendor_init_31_0 base_typeattr_522_31_0 (unix_stream_socket (connectto)))"
+  ],
+  "hybrid_only_observed": [
+    "(neverallow base_typeattr_472_31_0 iorapd_data_file_31_0 (dir (write lock relabelfrom append map unlink link rename execute quotaon mounton audit_access execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))",
+    "(neverallow base_typeattr_474_31_0 iorapd_data_file_31_0 (fifo_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_474_31_0 iorapd_data_file_31_0 (file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+    "(neverallow base_typeattr_474_31_0 iorapd_data_file_31_0 (lnk_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_474_31_0 iorapd_data_file_31_0 (sock_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow base_typeattr_476_31_0 iorapd_service_31_0 (service_manager (find)))",
+    "(neverallow base_typeattr_603 base_typeattr_607 (dir (create unlink)))",
+    "(neverallow base_typeattr_603 base_typeattr_607 (file (create unlink)))",
+    "(neverallow base_typeattr_831 base_typeattr_841 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow coredomain debugfs (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))",
+    "(neverallow domain base_typeattr_707 (filesystem (mount remount relabelfrom relabelto)))",
+    "(neverallow priv_app domain (netlink_route_socket (bind nlmsg_readpriv)))",
+    "(neverallow vendor_init_31_0 base_typeattr_521_31_0 (unix_stream_socket (connectto)))"
+  ],
+  "strict_test_timeout_seconds": 18,
+  "both_cil_compile_status": 0,
+  "both_strict_build_exit": 124,
+  "limitations": [
+    "Both strict policy builds timed out; rule counts are partial and not a full semantic diff.",
+    "Original vendor source policy files are not a complete running-device policy; product/ODM policy coverage has not been established.",
+    "No policy changes made. No boot or security certification."
+  ],
+  "exact_file_context_pattern_conflicts": 0,
+  "vintf_vendor_target_level": 5,
+  "framework_matrix_level_5_present": true
+}
