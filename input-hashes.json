@@ -1,0 +1,10 @@
+{
+  "system/system/etc/selinux/plat_sepolicy.cil": "5b1e5f8b2de4719bd5a1e8a8d7795c2d56886a8b9abf79f38fc871a3f5d1afaf",
+  "system/system/etc/selinux/mapping/31.0.cil": "b3427009c183747eef6ccdf4c6f2590d9503003d72cfc3c00f4754cdfac0d6ac",
+  "system/system/etc/selinux/mapping/31.0.compat.cil": "adddc30714cef2ec2beb4eecdc24df86acb145e390a708bd2ae5ac41b6fd7630",
+  "system_ext/etc/selinux/system_ext_sepolicy.cil": "cffe43e1eed73125df25ef166ec8723175279ea163285d4823bb906f382aed80",
+  "system_ext/etc/selinux/mapping/31.0.cil": "9080de6d99cae82cd16ad8e00958f556cabd3e3652c3c4bc3cfb3dbe2941e944",
+  "system_ext/etc/selinux/mapping/31.0.compat.cil": "f904dc9ecd3605304ee54a481e3e0d199ee43dee103381ce36a8420e9da94e63",
+  "vendor/etc/selinux/plat_pub_versioned.cil": "22b9a7c2e36b16a43798b19c43d61874e6d9dd3c1b0e997caf15a70a11623c05",
+  "vendor/etc/selinux/vendor_sepolicy.cil": "511942215420c1cb615f92406fd0a1445a2dd2e87985c99f466070de50730938"
+}

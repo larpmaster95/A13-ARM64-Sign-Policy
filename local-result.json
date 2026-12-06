@@ -1,0 +1,34 @@
+{
+  "local_compiler": "libsepol.so.2 CIL compiler, MLS, multiple declarations, generated attribute expansion, policy version 31, strict checks enabled",
+  "complete": true,
+  "cil_compile_status": 0,
+  "build_policydb_status": -1,
+  "neverallow": 157,
+  "neverallowx": 1,
+  "previous_platform_checks": 119,
+  "candidate_platform_checks": 114,
+  "removed_platform_checks": [
+    [
+      "neverallow",
+      "15833"
+    ],
+    [
+      "neverallow",
+      "15843"
+    ],
+    [
+      "neverallow",
+      "20375"
+    ],
+    [
+      "neverallow",
+      "21091"
+    ],
+    [
+      "neverallow",
+      "25526"
+    ]
+  ],
+  "new_platform_checks": [],
+  "scope": "eight collected CIL files; stock donor also fails; not installation ready"
+}
